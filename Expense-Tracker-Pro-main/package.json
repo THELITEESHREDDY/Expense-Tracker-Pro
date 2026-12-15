@@ -1,0 +1,11 @@
+{
+     "name": "expense-tracker-pro-fullstack",
+     "private": true,
+     "version": "1.0.0",
+     "type": "module",
+     "scripts": {
+       "start": "node server/server.js",
+       "install:all": "npm install --prefix server && npm install --prefix client",
+       "build": "npm run install:all && npm run build --prefix client"
+     }
+   }

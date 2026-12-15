@@ -1,0 +1,78 @@
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+}
+
+.stat-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+/* Flat (non-gradient) icon backgrounds */
+.stat-icon-primary { background: #eef2ff; }
+.stat-icon-success { background: #ecfdf5; }
+.stat-icon-danger { background: #fef2f2; }
+.stat-icon-warning { background: #fffbeb; }
+
+.stat-label {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin-bottom: 4px;
+}
+
+.stat-value {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+/* Gradient stat cards, CRED / Razorpay style */
+.stat-card-gradient {
+  border: none;
+  color: #fff;
+}
+
+.stat-card-gradient .stat-label {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.stat-card-gradient .stat-value {
+  color: #fff;
+}
+
+.stat-card-gradient .stat-icon {
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(4px);
+}
+
+.stat-card-primary.stat-card-gradient {
+  background: linear-gradient(135deg, #6366f1, #4338ca);
+  box-shadow: 0 10px 24px rgba(79, 70, 229, 0.28);
+}
+
+.stat-card-success.stat-card-gradient {
+  background: linear-gradient(135deg, #34d399, #059669);
+  box-shadow: 0 10px 24px rgba(5, 150, 105, 0.28);
+}
+
+.stat-card-danger.stat-card-gradient {
+  background: linear-gradient(135deg, #fb7185, #e11d48);
+  box-shadow: 0 10px 24px rgba(225, 29, 72, 0.28);
+}
+
+.stat-card-warning.stat-card-gradient {
+  background: linear-gradient(135deg, #fbbf24, #d97706);
+  box-shadow: 0 10px 24px rgba(217, 119, 6, 0.28);
+}

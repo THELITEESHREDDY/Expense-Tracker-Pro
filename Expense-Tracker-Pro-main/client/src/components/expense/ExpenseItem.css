@@ -1,0 +1,71 @@
+.expense-row td {
+  padding: 14px 10px;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 0.88rem;
+}
+
+.expense-title {
+  font-weight: 600;
+}
+
+.expense-notes {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+.category-badge {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.expense-amount {
+  font-weight: 700;
+}
+
+.amount-income {
+  color: #16a34a;
+}
+
+.amount-expense {
+  color: #dc2626;
+}
+
+.type-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.type-income {
+  background: linear-gradient(135deg, #dcfce7, #bbf7d0);
+  color: #15803d;
+}
+
+.type-expense {
+  background: linear-gradient(135deg, #fee2e2, #fecaca);
+  color: #b91c1c;
+}
+
+.expense-actions {
+  display: flex;
+  gap: 14px;
+}
+
+.action-link {
+  color: var(--color-primary);
+  font-weight: 600;
+  font-size: 0.82rem;
+  background: none;
+}
+
+.action-link.danger {
+  color: var(--color-danger);
+}

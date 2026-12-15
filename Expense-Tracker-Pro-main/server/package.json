@@ -1,0 +1,22 @@
+{
+  "name": "expense-tracker-pro-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Express + MongoDB Atlas backend for Expense Tracker Pro",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.0",
+    "morgan": "^1.10.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {}
+}
